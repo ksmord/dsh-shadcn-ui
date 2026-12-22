@@ -30,10 +30,16 @@ else {
   const html = fs.readFileSync(canvasPath, 'utf8')
   const size = fs.statSync(canvasPath).size
   if (size >= 2 * 1024 * 1024) errors.push(`canvas too large: ${size}`)
-  if (/<script[^>]+src=/i.test(html)) errors.push('canvas has external script src')
+  const scriptSrcs = [...html.matchAll(/<script[^>]+src=["']([^"']+)["']/gi)].map((m) => m[1])
+  if (scriptSrcs.length === 0) errors.push('canvas must use same-origin external script (CSP blocks inline scripts)')
+  for (const src of scriptSrcs) if (/^(?:[a-z][a-z0-9+.-]*:)?\/\//i.test(src) || src.startsWith('/')) errors.push(`canvas script src must be relative: ${src}`)
+  if (/<script(?![^>]*\bsrc=)[^>]*>/i.test(html)) errors.push('canvas has inline script (blocked by CSP)')
   if (/<link[^>]+rel=["']?stylesheet/i.test(html)) errors.push('canvas has external stylesheet')
-  if (/\beval\s*\(/.test(html)) errors.push('canvas contains eval(')
-  if (!html.includes('dshCanvas') || !html.includes('ready(document.documentElement.scrollHeight)')) errors.push('canvas missing window.dshCanvas.ready() handshake')
+  const appPath = path.join(plugin, 'canvas/app.js')
+  const app = fs.existsSync(appPath) ? fs.readFileSync(appPath, 'utf8') : ''
+  if (!app) errors.push('canvas/app.js missing (CSP requires same-origin external script)')
+  if (/\beval\s*\(/.test(html) || /\beval\s*\(/.test(app)) errors.push('canvas contains eval(')
+  if (!app.includes('dshCanvas') || !app.includes('ready(document.documentElement.scrollHeight)')) errors.push('canvas missing window.dshCanvas.ready() handshake')
   if (/(https?:)?\/\/[^"'\s<>]+\.(js|css|png|jpg|jpeg|woff2?)\b/i.test(html)) errors.push('canvas references remote asset')
 }
 const canvasFiles = fs.existsSync(path.join(plugin, 'canvas')) ? fs.readdirSync(path.join(plugin, 'canvas')) : []

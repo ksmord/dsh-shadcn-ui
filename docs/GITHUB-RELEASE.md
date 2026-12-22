@@ -26,3 +26,9 @@
 - Release：https://github.com/ksmord/dsh-shadcn-ui/releases/tag/v0.1.1
 - 附件：`dsh-shadcn-ui-0.1.1.tgz`（sha256 b772bcf774e7c65aa45a9c427f62ebd96ef9ca2c7739b275697707fb2a6b0802）
 - 修复：canvas 增加 window.dshCanvas.ready() 握手（见 docs/BUG-CANVAS-CIRCUIT-2026-12-22.md）
+
+## v0.1.2（CSP 外链脚本修复）
+
+- Release：https://github.com/ksmord/dsh-shadcn-ui/releases/tag/v0.1.2
+- 附件：`dsh-shadcn-ui-0.1.2.tgz`
+- 修复：画布 JS 从内联 `<script>` 改为同源 `<script src="./app.js">`，符合 canvas CSP `script-src <origin>`；0.1.1 的 ready 握手才真正能执行。见 docs/BUG-CANVAS-CIRCUIT-2026-12-22.md 第二层。

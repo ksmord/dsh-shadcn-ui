@@ -33,13 +33,13 @@ write('plugin/package.json', JSON.stringify(tpl, null, 2) + '\n')
 // 3. Component map + canvas payload
 copy('packages/component-map/data/components.json', 'plugin/data/components.json')
 if (fs.existsSync(path.join(root, 'showcase/dist/index.html'))) {
-  copy('showcase/dist/index.html', 'plugin/canvas/index.html')
+  for (const f of ['index.html', 'app.js']) copy(`showcase/dist/${f}`, `plugin/canvas/${f}`)
 }
 
 const manifestBytes = fs.statSync(path.join(root, 'plugin/package.json')).size
-const canvasBytes = fs.existsSync(path.join(root, 'plugin/canvas/index.html')) ? fs.statSync(path.join(root, 'plugin/canvas/index.html')).size : 0
+const canvasBytes = ['index.html', 'app.js'].reduce((n, f) => n + (fs.existsSync(path.join(root, 'plugin/canvas', f)) ? fs.statSync(path.join(root, 'plugin/canvas', f)).size : 0), 0)
 console.log(`plugin/package.json  ${manifestBytes} bytes (limit 16384)`)
-console.log(`plugin/canvas/index.html ${canvasBytes} bytes (limit 2097152)`)
+console.log(`plugin/canvas total ${canvasBytes} bytes (limit 4194304)`)
 console.log(`themes: ${themes.map((t) => t.id).join(', ')}`)
 if (manifestBytes >= 16384) process.exitCode = 1
-if (canvasBytes === 0 || canvasBytes >= 2097152) process.exitCode = 1
+if (canvasBytes === 0 || canvasBytes >= 4 * 1024 * 1024) process.exitCode = 1

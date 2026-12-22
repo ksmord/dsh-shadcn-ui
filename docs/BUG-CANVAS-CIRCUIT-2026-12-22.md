@@ -40,3 +40,21 @@
 ## 如何恢复被熔断的页面
 
 熔断是内存态，`circuitDuration = 5min`；最后一次异常（20:41）之后超过 5 分钟会自动失效。重新从「组件画布」进入即可；若刚点完仍在 5 分钟内，等一会或重启 App 后重进。
+
+## 第二层：0.1.1 之后仍「插件画布已停止响应」的根因（0.1.2 修复）
+
+21:14 截图变成「插件画布已停止响应」（`plugslotsCanvasCrashed`，不是之前的「多次异常」）。读 App 源码 + 0.1.1 产物发现：
+
+- `app/lib/ui/plugins/canvas/canvas_server.dart` 的 `buildCanvasCsp` 返回
+  `... style-src <origin> 'unsafe-inline'; script-src <origin>; ...` —— **`script-src` 没有 `'unsafe-inline'`**，只允许同源外部脚本。
+- 0.1.1 的 `dist/index.html`（528,047 B）还是单一 HTML：`<script>...462KB JS...</script>` 全内联。
+  我们的 `dshCanvas.ready()` 写在那个内联 bundle 里 → 被 CSP 拦掉，页面 JS 一行都没执行 → 5 秒
+  `readyTimeout` 记一次 fault → `_phase = crashed` → 看到「插件画布已停止响应 / 重新载入」。
+- 沙箱里 `style-src` 允许 `'unsafe-inline'`，所以 CSS 可以继续内联，只有 JS 必须走同源文件。
+
+0.1.2 修复：
+- `showcase/build.mjs`：不再把 `js` 塞进 `<script>`，改为写 `dist/app.js`（462,124 B）+ `dist/index.html`（65,946 B），HTML 用 `<script src="./app.js"></script>`。
+- `scripts/build-canvas.mjs` / `scripts/build-plugin.mjs`：连同 app.js 一起拷到 `plugin/canvas/`。
+- `scripts/verify.mjs`：断言 HTML 只有同源外部 script、没有内联 script，且 app.js 含 `dshCanvas` 与 `ready(document.documentElement.scrollHeight)`。
+- 版本 0.1.2，`/sdcard/Download/DSH-Go/dsh-shadcn-ui-0.1.2.tgz` 本地导入；`dsh plugin --profile web list` → `dsh-shadcn-ui@0.1.2`。
+- 重新打开「组件画布」即可（熔断内存态已过期）。

@@ -20,5 +20,5 @@ if (!fs.existsSync(path.join(shadow, 'node_modules'))) {
 }
 execFileSync(process.execPath, [path.join(shadow, 'build.mjs')], { cwd: shadow, stdio: 'inherit' })
 fs.mkdirSync(path.join(src, 'dist'), { recursive: true })
-fs.copyFileSync(path.join(shadow, 'dist/index.html'), path.join(src, 'dist/index.html'))
-console.log('copied to', path.join(src, 'dist/index.html'))
+for (const f of ['index.html', 'app.js']) fs.copyFileSync(path.join(shadow, 'dist', f), path.join(src, 'dist', f))
+console.log('copied to', path.join(src, 'dist'))

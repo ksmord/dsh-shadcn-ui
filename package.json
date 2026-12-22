@@ -1,6 +1,6 @@
 {
   "name": "shadcn-dsh",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "shadcn/ui adapted as a native dsh-go plugin: themes, component map, offline canvas",

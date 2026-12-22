@@ -1,6 +1,6 @@
 {
   "name": "dsh-shadcn-ui",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "shadcn/ui for DSH Go: 62 components, design tokens, 2 themes and an offline canvas",
   "license": "MIT",
   "author": "ksmord",

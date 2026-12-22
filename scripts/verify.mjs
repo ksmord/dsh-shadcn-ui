@@ -80,7 +80,7 @@ if (check) {
 console.log('verify summary')
 console.log(`  manifest bytes : ${bytes}`)
 console.log(`  themes         : ${themes.map((t) => t.id).join(', ') || '(none)'}`)
-console.log(`  canvas bytes   : ${fs.existsSync(canvasPath) ? fs.statSync(canvasPath).size : 0}`)
+console.log(`  canvas bytes   : ${canvasTotal} (index.html + app.js)`)
 console.log(`  components     : ${JSON.stringify(cache.length)}`)
 if (errors.length) {
   console.error('\nFAIL')

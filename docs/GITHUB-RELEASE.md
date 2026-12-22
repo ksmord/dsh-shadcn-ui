@@ -30,5 +30,5 @@
 ## v0.1.2（CSP 外链脚本修复）
 
 - Release：https://github.com/ksmord/dsh-shadcn-ui/releases/tag/v0.1.2
-- 附件：`dsh-shadcn-ui-0.1.2.tgz`
+- 附件：`dsh-shadcn-ui-0.1.2.tgz`（sha256 130c5437f92a1f83f77b2c9c41bc71d8e1d601d95040d554178b5463707bf583）
 - 修复：画布 JS 从内联 `<script>` 改为同源 `<script src="./app.js">`，符合 canvas CSP `script-src <origin>`；0.1.1 的 ready 握手才真正能执行。见 docs/BUG-CANVAS-CIRCUIT-2026-12-22.md 第二层。

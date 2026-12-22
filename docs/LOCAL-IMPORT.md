@@ -17,6 +17,6 @@
 
 ## 0.1.2 更新（21:32）
 
-- 新包：`/sdcard/Download/DSH-Go/dsh-shadcn-ui-0.1.2.tgz`
+- 新包：`/sdcard/Download/DSH-Go/dsh-shadcn-ui-0.1.2.tgz`（sha256 `130c543...bf583`）
 - 已 remove 旧 0.1.1 → add 0.1.2；`dsh plugin --profile web list` → `dsh-shadcn-ui@0.1.2`
 - 修复 CSP 内联脚本被拦：改为 `dist/app.js` + `<script src="./app.js">`

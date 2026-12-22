@@ -1,0 +1,24 @@
+{
+  "name": "@shadcn-dsh/adapter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shadcn UI themes.ts -> dsh-go 48-color theme adapter",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "shadcn-dsh-adapter": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "npx --yes tsx --test test/*.test.ts",
+    "build": "npx --yes esbuild src/index.ts src/cli.ts --bundle --platform=node --format=esm --outdir=dist --packages=external",
+    "cli": "npx --yes tsx src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

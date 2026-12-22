@@ -1,0 +1,408 @@
+{
+  "name": "dsh-shadcn-ui",
+  "version": "0.1.0",
+  "description": "shadcn/ui for DSH Go: 62 components, design tokens, 2 themes and an offline canvas",
+  "license": "MIT",
+  "author": "ksmord",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ksmord/dsh-shadcn-ui.git"
+  },
+  "homepage": "https://github.com/ksmord/dsh-shadcn-ui",
+  "keywords": [
+    "dsh-go",
+    "dsh-go-plugin",
+    "shadcn",
+    "shadcn-ui",
+    "ui",
+    "theme"
+  ],
+  "files": [
+    "lib",
+    "data",
+    "canvas",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "Shadcn UI",
+      "en": "Shadcn UI"
+    },
+    "icon": "palette",
+    "capabilities": [
+      "canvas"
+    ],
+    "contributes": {
+      "themes": [
+        {
+          "id": "shadcn-neutral",
+          "label": {
+            "zh": "Shadcn 中性",
+            "en": "Shadcn Neutral"
+          },
+          "description": {
+            "zh": "Shadcn/ui Neutral 明暗主题，映射为 DSH Go 48 色令牌。",
+            "en": "Shadcn/ui Neutral light/dark theme mapped to 48 DSH Go tokens."
+          },
+          "extends": "paper",
+          "seed": "#171717",
+          "seedDark": "#e5e5e5",
+          "light": {
+            "backdropTop": "#ffffff",
+            "backdropBottom": "#ffffff",
+            "glowPrimary": "#171717",
+            "glowSecondary": "#737373",
+            "surface": "#ffffff",
+            "onSurface": "#0a0a0a",
+            "onSurfaceVariant": "#737373",
+            "outline": "#e5e5e5",
+            "outlineVariant": "#e5e5e5",
+            "primary": "#171717",
+            "onPrimary": "#fafafa",
+            "primaryContainer": "#f5f5f5",
+            "onPrimaryContainer": "#171717",
+            "userBubble": "#171717",
+            "onUserBubble": "#fafafa",
+            "assistantBubble": "#ffffff",
+            "onAssistantBubble": "#0a0a0a",
+            "codeWellBg": "#ffffff",
+            "codeWellHeader": "#f5f5f5",
+            "codeWellFg": "#0a0a0a",
+            "codeWellBorder": "#e5e5e5",
+            "link": "#2563eb",
+            "heading": "#0a0a0a",
+            "rule": "#e5e5e5",
+            "userBubbleBorder": "#171717",
+            "assistantBorder": "#e5e5e5",
+            "composerFill": "#ffffff",
+            "composerBorder": "#e5e5e5",
+            "sendButton": "#171717",
+            "onSendButton": "#fafafa",
+            "inlineCodeBg": "#f5f5f5",
+            "inlineCodeFg": "#0a0a0a",
+            "patternInk": "#e5e5e5",
+            "cardFill": "#ffffff",
+            "chromeFill": "#ffffff",
+            "sheetFill": "#ffffff",
+            "hairline": "#e5e5e5",
+            "textTertiary": "#737373",
+            "success": "#16a34a",
+            "warning": "#f59e0b",
+            "danger": "#e7000b",
+            "info": "#2563eb",
+            "syntaxKeyword": "#7c3aed",
+            "syntaxString": "#16a34a",
+            "syntaxNumber": "#ea580c",
+            "syntaxComment": "#737373",
+            "syntaxFunction": "#2563eb",
+            "syntaxType": "#0891b2"
+          },
+          "dark": {
+            "backdropTop": "#0a0a0a",
+            "backdropBottom": "#171717",
+            "glowPrimary": "#e5e5e5",
+            "glowSecondary": "#737373",
+            "surface": "#0a0a0a",
+            "onSurface": "#fafafa",
+            "onSurfaceVariant": "#a1a1a1",
+            "outline": "#232323",
+            "outlineVariant": "#2f2f2f",
+            "primary": "#e5e5e5",
+            "onPrimary": "#171717",
+            "primaryContainer": "#262626",
+            "onPrimaryContainer": "#fafafa",
+            "userBubble": "#e5e5e5",
+            "onUserBubble": "#171717",
+            "assistantBubble": "#171717",
+            "onAssistantBubble": "#fafafa",
+            "codeWellBg": "#0a0a0a",
+            "codeWellHeader": "#262626",
+            "codeWellFg": "#fafafa",
+            "codeWellBorder": "#232323",
+            "link": "#2563eb",
+            "heading": "#fafafa",
+            "rule": "#232323",
+            "userBubbleBorder": "#e5e5e5",
+            "assistantBorder": "#232323",
+            "composerFill": "#171717",
+            "composerBorder": "#2f2f2f",
+            "sendButton": "#e5e5e5",
+            "onSendButton": "#171717",
+            "inlineCodeBg": "#262626",
+            "inlineCodeFg": "#fafafa",
+            "patternInk": "#232323",
+            "cardFill": "#171717",
+            "chromeFill": "#0a0a0a",
+            "sheetFill": "#171717",
+            "hairline": "#232323",
+            "textTertiary": "#a1a1a1",
+            "success": "#16a34a",
+            "warning": "#f59e0b",
+            "danger": "#ff6467",
+            "info": "#2563eb",
+            "syntaxKeyword": "#7c3aed",
+            "syntaxString": "#16a34a",
+            "syntaxNumber": "#ea580c",
+            "syntaxComment": "#a1a1a1",
+            "syntaxFunction": "#2563eb",
+            "syntaxType": "#0891b2"
+          },
+          "surface": {
+            "preset": "flat",
+            "pattern": "none",
+            "patternOpacity": 0,
+            "backdropGradient": "vertical",
+            "glowLayout": "corners"
+          },
+          "bubble": {
+            "userStyle": "soft",
+            "assistantStyle": "plain",
+            "cornerStyle": "round",
+            "bubbleCorners": "uniform",
+            "headerStyle": "ghost",
+            "composerStyle": "outlined",
+            "sendButtonStyle": "primary",
+            "sendButtonShape": "squircle",
+            "codeBlockStyle": "outlined",
+            "turnDivider": "hairline",
+            "corners": 10
+          }
+        },
+        {
+          "id": "shadcn-zinc-blue",
+          "label": {
+            "zh": "Shadcn 锌灰 · 蓝",
+            "en": "Shadcn Zinc · Blue"
+          },
+          "description": {
+            "zh": "Shadcn/ui Zinc + Blue 明暗主题，映射为 DSH Go 48 色令牌。",
+            "en": "Shadcn/ui Zinc + Blue light/dark theme mapped to 48 DSH Go tokens."
+          },
+          "extends": "paper",
+          "seed": "#1447e6",
+          "seedDark": "#193cb8",
+          "light": {
+            "backdropTop": "#ffffff",
+            "backdropBottom": "#ffffff",
+            "glowPrimary": "#1447e6",
+            "glowSecondary": "#2b7fff",
+            "surface": "#ffffff",
+            "onSurface": "#09090b",
+            "onSurfaceVariant": "#71717b",
+            "outline": "#e4e4e7",
+            "outlineVariant": "#e4e4e7",
+            "primary": "#1447e6",
+            "onPrimary": "#eff6ff",
+            "primaryContainer": "#f4f4f5",
+            "onPrimaryContainer": "#18181b",
+            "userBubble": "#1447e6",
+            "onUserBubble": "#eff6ff",
+            "assistantBubble": "#ffffff",
+            "onAssistantBubble": "#09090b",
+            "codeWellBg": "#ffffff",
+            "codeWellHeader": "#f4f4f5",
+            "codeWellFg": "#09090b",
+            "codeWellBorder": "#e4e4e7",
+            "link": "#2563eb",
+            "heading": "#09090b",
+            "rule": "#e4e4e7",
+            "userBubbleBorder": "#1447e6",
+            "assistantBorder": "#e4e4e7",
+            "composerFill": "#ffffff",
+            "composerBorder": "#e4e4e7",
+            "sendButton": "#1447e6",
+            "onSendButton": "#eff6ff",
+            "inlineCodeBg": "#f4f4f5",
+            "inlineCodeFg": "#09090b",
+            "patternInk": "#e4e4e7",
+            "cardFill": "#ffffff",
+            "chromeFill": "#ffffff",
+            "sheetFill": "#ffffff",
+            "hairline": "#e4e4e7",
+            "textTertiary": "#71717b",
+            "success": "#16a34a",
+            "warning": "#f59e0b",
+            "danger": "#e7000b",
+            "info": "#2563eb",
+            "syntaxKeyword": "#7c3aed",
+            "syntaxString": "#16a34a",
+            "syntaxNumber": "#ea580c",
+            "syntaxComment": "#71717b",
+            "syntaxFunction": "#2563eb",
+            "syntaxType": "#0891b2"
+          },
+          "dark": {
+            "backdropTop": "#09090b",
+            "backdropBottom": "#18181b",
+            "glowPrimary": "#193cb8",
+            "glowSecondary": "#2b7fff",
+            "surface": "#09090b",
+            "onSurface": "#fafafa",
+            "onSurfaceVariant": "#9f9fa9",
+            "outline": "#222223",
+            "outlineVariant": "#2e2e30",
+            "primary": "#193cb8",
+            "onPrimary": "#eff6ff",
+            "primaryContainer": "#27272a",
+            "onPrimaryContainer": "#fafafa",
+            "userBubble": "#193cb8",
+            "onUserBubble": "#eff6ff",
+            "assistantBubble": "#18181b",
+            "onAssistantBubble": "#fafafa",
+            "codeWellBg": "#09090b",
+            "codeWellHeader": "#27272a",
+            "codeWellFg": "#fafafa",
+            "codeWellBorder": "#222223",
+            "link": "#2563eb",
+            "heading": "#fafafa",
+            "rule": "#222223",
+            "userBubbleBorder": "#193cb8",
+            "assistantBorder": "#222223",
+            "composerFill": "#18181b",
+            "composerBorder": "#2e2e30",
+            "sendButton": "#193cb8",
+            "onSendButton": "#eff6ff",
+            "inlineCodeBg": "#27272a",
+            "inlineCodeFg": "#fafafa",
+            "patternInk": "#222223",
+            "cardFill": "#18181b",
+            "chromeFill": "#09090b",
+            "sheetFill": "#18181b",
+            "hairline": "#222223",
+            "textTertiary": "#9f9fa9",
+            "success": "#16a34a",
+            "warning": "#f59e0b",
+            "danger": "#ff6467",
+            "info": "#2563eb",
+            "syntaxKeyword": "#7c3aed",
+            "syntaxString": "#16a34a",
+            "syntaxNumber": "#ea580c",
+            "syntaxComment": "#9f9fa9",
+            "syntaxFunction": "#2563eb",
+            "syntaxType": "#0891b2"
+          },
+          "surface": {
+            "preset": "flat",
+            "pattern": "none",
+            "patternOpacity": 0,
+            "backdropGradient": "vertical",
+            "glowLayout": "corners"
+          },
+          "bubble": {
+            "userStyle": "soft",
+            "assistantStyle": "plain",
+            "cornerStyle": "round",
+            "bubbleCorners": "uniform",
+            "headerStyle": "ghost",
+            "composerStyle": "outlined",
+            "sendButtonStyle": "primary",
+            "sendButtonShape": "squircle",
+            "codeBlockStyle": "outlined",
+            "turnDivider": "hairline",
+            "corners": 10
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": "catalog",
+          "title": {
+            "zh": "组件库",
+            "en": "Components"
+          },
+          "icon": "puzzle",
+          "placement": [
+            "plugin",
+            "features",
+            "chat.panel"
+          ],
+          "presentation": "page"
+        },
+        {
+          "id": "tokens",
+          "title": {
+            "zh": "设计令牌",
+            "en": "Tokens"
+          },
+          "icon": "palette",
+          "placement": [
+            "plugin",
+            "features"
+          ],
+          "presentation": "page"
+        },
+        {
+          "id": "guide",
+          "title": {
+            "zh": "使用指南",
+            "en": "Guide"
+          },
+          "icon": "book",
+          "placement": [
+            "plugin",
+            "features"
+          ],
+          "presentation": "page"
+        }
+      ],
+      "canvases": [
+        {
+          "id": "gallery",
+          "title": {
+            "zh": "组件画布",
+            "en": "Gallery"
+          },
+          "icon": "gallery",
+          "root": "canvas",
+          "entry": "index.html",
+          "placement": [
+            "plugin",
+            "features",
+            "chat.panel"
+          ],
+          "presentation": "page",
+          "fallbackPanel": "catalog",
+          "requires": [
+            "canvas"
+          ]
+        }
+      ],
+      "composer.tools": [
+        {
+          "id": "open-catalog",
+          "label": {
+            "zh": "组件库",
+            "en": "Browse"
+          },
+          "icon": "puzzle",
+          "panel": "catalog"
+        },
+        {
+          "id": "open-tokens",
+          "label": {
+            "zh": "主题令牌",
+            "en": "Themes"
+          },
+          "icon": "palette",
+          "panel": "tokens"
+        }
+      ]
+    }
+  }
+}

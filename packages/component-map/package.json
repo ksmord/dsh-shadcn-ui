@@ -1,0 +1,11 @@
+{
+  "name": "@shadcn-dsh/component-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "62 shadcn/ui components -> dsh-go native view component map",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "shadcn-dsh",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "shadcn/ui adapted as a native dsh-go plugin: themes, component map, offline canvas",
+  "scripts": {
+    "build": "node scripts/build-plugin.mjs",
+    "build:canvas": "node scripts/build-canvas.mjs",
+    "test": "npm --prefix packages/adapter test && npm --prefix packages/component-map run validate",
+    "verify": "node scripts/verify.mjs",
+    "full": "npm run build:canvas && npm run build && npm test && npm run verify"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

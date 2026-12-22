@@ -1,0 +1,498 @@
+[
+  {
+    "name": "accordion",
+    "title": "Accordion",
+    "category": "布局",
+    "dsh": ["accordion"],
+    "status": "native",
+    "note": "折叠面板直接对应原生 accordion 视图。"
+  },
+  {
+    "name": "alert",
+    "title": "Alert",
+    "category": "反馈",
+    "dsh": ["callout"],
+    "status": "native",
+    "note": "提示条映射为 callout。"
+  },
+  {
+    "name": "alert-dialog",
+    "title": "Alert Dialog",
+    "category": "浮层",
+    "dsh": ["confirm"],
+    "status": "composed",
+    "note": "模态确认对话框由 confirm 卡片承载。"
+  },
+  {
+    "name": "aspect-ratio",
+    "title": "Aspect Ratio",
+    "category": "布局",
+    "dsh": ["image"],
+    "status": "composed",
+    "note": "固定比例容器映射为 image 宽高比约束。"
+  },
+  {
+    "name": "avatar",
+    "title": "Avatar",
+    "category": "数据展示",
+    "dsh": ["avatar"],
+    "status": "native",
+    "note": "头像直接对应原生 avatar。"
+  },
+  {
+    "name": "badge",
+    "title": "Badge",
+    "category": "数据展示",
+    "dsh": ["badge"],
+    "status": "native",
+    "note": "徽标直接对应原生 badge。"
+  },
+  {
+    "name": "breadcrumb",
+    "title": "Breadcrumb",
+    "category": "导航",
+    "dsh": ["row", "text"],
+    "status": "composed",
+    "note": "面包屑用 row 排列若干 text 节点。"
+  },
+  {
+    "name": "button",
+    "title": "Button",
+    "category": "基础",
+    "dsh": ["actions"],
+    "status": "native",
+    "note": "按钮映射为 actions 操作行。"
+  },
+  {
+    "name": "button-group",
+    "title": "Button Group",
+    "category": "基础",
+    "dsh": ["actions", "segmented"],
+    "status": "composed",
+    "note": "按钮组用 actions 排列，互斥选择可降级为 segmented。"
+  },
+  {
+    "name": "calendar",
+    "title": "Calendar",
+    "category": "表单",
+    "dsh": ["date"],
+    "status": "composed",
+    "note": "单日选择映射为表单 date 字段，区间用两枚 date。"
+  },
+  {
+    "name": "card",
+    "title": "Card",
+    "category": "布局",
+    "dsh": ["stack"],
+    "status": "native",
+    "note": "卡片映射为 stack 容器。"
+  },
+  {
+    "name": "carousel",
+    "title": "Carousel",
+    "category": "数据展示",
+    "dsh": ["stack", "segmented"],
+    "status": "composed",
+    "note": "轮播用 stack 内容加 segmented/actions 翻页。"
+  },
+  {
+    "name": "chart",
+    "title": "Chart",
+    "category": "数据展示",
+    "dsh": ["chart"],
+    "status": "native",
+    "note": "图表直接对应原生 chart。"
+  },
+  {
+    "name": "checkbox",
+    "title": "Checkbox",
+    "category": "表单",
+    "dsh": ["toggle", "options"],
+    "status": "composed",
+    "note": "复选映射为 toggle/options multi 组合。"
+  },
+  {
+    "name": "collapsible",
+    "title": "Collapsible",
+    "category": "布局",
+    "dsh": ["accordion"],
+    "status": "composed",
+    "note": "单项折叠用 accordion 单面板承载。"
+  },
+  {
+    "name": "combobox",
+    "title": "Combobox",
+    "category": "表单",
+    "dsh": ["select"],
+    "status": "composed",
+    "note": "可搜索下拉降级为 select。"
+  },
+  {
+    "name": "command",
+    "title": "Command",
+    "category": "导航",
+    "dsh": ["sheet", "textField"],
+    "status": "composed",
+    "note": "命令面板用 sheet 承载，textField 做过滤。"
+  },
+  {
+    "name": "context-menu",
+    "title": "Context Menu",
+    "category": "浮层",
+    "dsh": ["actions"],
+    "status": "composed",
+    "note": "上下文菜单映射为长按 actions 行。"
+  },
+  {
+    "name": "dialog",
+    "title": "Dialog",
+    "category": "浮层",
+    "dsh": ["sheet"],
+    "status": "app",
+    "note": "对话框由 App 级 sheet 承载。"
+  },
+  {
+    "name": "drawer",
+    "title": "Drawer",
+    "category": "浮层",
+    "dsh": ["sheet"],
+    "status": "app",
+    "note": "抽屉由 App 级 sheet 承载。"
+  },
+  {
+    "name": "dropdown-menu",
+    "title": "Dropdown Menu",
+    "category": "浮层",
+    "dsh": ["actions"],
+    "status": "composed",
+    "note": "下拉菜单映射为 actions 选项列表。"
+  },
+  {
+    "name": "empty",
+    "title": "Empty",
+    "category": "反馈",
+    "dsh": ["emptyState"],
+    "status": "native",
+    "note": "空态直接对应原生 emptyState。"
+  },
+  {
+    "name": "field",
+    "title": "Field",
+    "category": "表单",
+    "dsh": ["form"],
+    "status": "composed",
+    "note": "字段包装映射为 form 内单个字段组。"
+  },
+  {
+    "name": "form",
+    "title": "Form",
+    "category": "表单",
+    "dsh": ["form"],
+    "status": "native",
+    "note": "表单直接对应原生 form 卡片。"
+  },
+  {
+    "name": "hover-card",
+    "title": "Hover Card",
+    "category": "浮层",
+    "dsh": ["callout"],
+    "status": "composed",
+    "note": "悬浮卡片映射为 callout。"
+  },
+  {
+    "name": "input",
+    "title": "Input",
+    "category": "表单",
+    "dsh": ["textField"],
+    "status": "native",
+    "note": "单行输入直接对应原生 textField。"
+  },
+  {
+    "name": "input-group",
+    "title": "Input Group",
+    "category": "表单",
+    "dsh": ["row", "textField"],
+    "status": "composed",
+    "note": "输入组用 row 组合前后缀按钮与 textField。"
+  },
+  {
+    "name": "input-otp",
+    "title": "Input OTP",
+    "category": "表单",
+    "dsh": ["textField"],
+    "status": "composed",
+    "note": "验证码用单个 textField 承载。"
+  },
+  {
+    "name": "item",
+    "title": "Item",
+    "category": "布局",
+    "dsh": ["row"],
+    "status": "composed",
+    "note": "列表项映射为 row。"
+  },
+  {
+    "name": "label",
+    "title": "Label",
+    "category": "基础",
+    "dsh": ["text"],
+    "status": "native",
+    "note": "标签映射为 text。"
+  },
+  {
+    "name": "menubar",
+    "title": "Menubar",
+    "category": "导航",
+    "dsh": ["actions"],
+    "status": "composed",
+    "note": "菜单栏映射为 actions 行。"
+  },
+  {
+    "name": "navigation-menu",
+    "title": "Navigation Menu",
+    "category": "导航",
+    "dsh": ["row", "sheet"],
+    "status": "composed",
+    "note": "导航菜单用 row 横向条目，层级用 sheet。"
+  },
+  {
+    "name": "pagination",
+    "title": "Pagination",
+    "category": "导航",
+    "dsh": ["actions"],
+    "status": "composed",
+    "note": "分页器映射为 actions 翻页按钮。"
+  },
+  {
+    "name": "popover",
+    "title": "Popover",
+    "category": "浮层",
+    "dsh": ["sheet"],
+    "status": "composed",
+    "note": "弹出面板用 sheet 承载。"
+  },
+  {
+    "name": "progress",
+    "title": "Progress",
+    "category": "反馈",
+    "dsh": ["progress"],
+    "status": "native",
+    "note": "进度条直接对应原生 progress。"
+  },
+  {
+    "name": "radio-group",
+    "title": "Radio Group",
+    "category": "表单",
+    "dsh": ["options"],
+    "status": "native",
+    "note": "单选组直接对应原生 options。"
+  },
+  {
+    "name": "resizable",
+    "title": "Resizable",
+    "category": "布局",
+    "dsh": ["stack"],
+    "status": "composed",
+    "note": "可调整布局用 stack 比例分区承载。"
+  },
+  {
+    "name": "scroll-area",
+    "title": "Scroll Area",
+    "category": "布局",
+    "dsh": ["stack"],
+    "status": "composed",
+    "note": "滚动区域用原生 stack 滚动。"
+  },
+  {
+    "name": "select",
+    "title": "Select",
+    "category": "表单",
+    "dsh": ["select"],
+    "status": "native",
+    "note": "下拉选择直接对应原生 select。"
+  },
+  {
+    "name": "separator",
+    "title": "Separator",
+    "category": "布局",
+    "dsh": ["divider"],
+    "status": "native",
+    "note": "分隔线直接对应原生 divider。"
+  },
+  {
+    "name": "sheet",
+    "title": "Sheet",
+    "category": "浮层",
+    "dsh": ["sheet"],
+    "status": "app",
+    "note": "侧边弹层由 App 级 sheet 承载。"
+  },
+  {
+    "name": "sidebar",
+    "title": "Sidebar",
+    "category": "导航",
+    "dsh": ["sheet", "stack"],
+    "status": "composed",
+    "note": "侧栏用 sheet 承载导航 stack。"
+  },
+  {
+    "name": "skeleton",
+    "title": "Skeleton",
+    "category": "反馈",
+    "dsh": ["progress"],
+    "status": "composed",
+    "note": "骨架占位用 progress 的加载态近似。"
+  },
+  {
+    "name": "slider",
+    "title": "Slider",
+    "category": "表单",
+    "dsh": ["slider"],
+    "status": "native",
+    "note": "滑块直接对应原生 slider。"
+  },
+  {
+    "name": "sonner",
+    "title": "Sonner",
+    "category": "反馈",
+    "dsh": ["toast"],
+    "status": "composed",
+    "note": "Sonner 通知映射为原生 toast。"
+  },
+  {
+    "name": "spinner",
+    "title": "Spinner",
+    "category": "反馈",
+    "dsh": ["progress"],
+    "status": "composed",
+    "note": "加载旋转器用 progress 的不定态承载。"
+  },
+  {
+    "name": "switch",
+    "title": "Switch",
+    "category": "表单",
+    "dsh": ["toggle"],
+    "status": "native",
+    "note": "开关直接对应原生 toggle。"
+  },
+  {
+    "name": "table",
+    "title": "Table",
+    "category": "数据展示",
+    "dsh": ["table"],
+    "status": "native",
+    "note": "表格直接对应原生 table。"
+  },
+  {
+    "name": "tabs",
+    "title": "Tabs",
+    "category": "导航",
+    "dsh": ["tabs"],
+    "status": "native",
+    "note": "标签页直接对应原生 tabs。"
+  },
+  {
+    "name": "textarea",
+    "title": "Textarea",
+    "category": "表单",
+    "dsh": ["textField"],
+    "status": "native",
+    "note": "多行文本映射为 textField 多行模式。"
+  },
+  {
+    "name": "toast",
+    "title": "Toast",
+    "category": "反馈",
+    "dsh": ["toast"],
+    "status": "composed",
+    "note": "轻提示映射为原生 toast。"
+  },
+  {
+    "name": "toggle",
+    "title": "Toggle",
+    "category": "表单",
+    "dsh": ["toggle"],
+    "status": "native",
+    "note": "切换按钮直接对应原生 toggle。"
+  },
+  {
+    "name": "toggle-group",
+    "title": "Toggle Group",
+    "category": "表单",
+    "dsh": ["segmented"],
+    "status": "native",
+    "note": "分段切换直接对应原生 segmented。"
+  },
+  {
+    "name": "tooltip",
+    "title": "Tooltip",
+    "category": "浮层",
+    "dsh": ["callout"],
+    "status": "composed",
+    "note": "工具提示用 callout 承载说明文字。"
+  },
+  {
+    "name": "kbd",
+    "title": "Kbd",
+    "category": "基础",
+    "dsh": ["text"],
+    "status": "native",
+    "note": "键帽映射为 text 行内样式。"
+  },
+  {
+    "name": "native-select",
+    "title": "Native Select",
+    "category": "表单",
+    "dsh": ["select"],
+    "status": "native",
+    "note": "原生下拉直接映射为 select。"
+  },
+  {
+    "name": "direction",
+    "title": "Direction",
+    "category": "基础",
+    "dsh": ["app"],
+    "status": "app",
+    "note": "方向提供者由 App 语言/RTL 设置承载。"
+  },
+  {
+    "name": "attachment",
+    "title": "Attachment",
+    "category": "聊天",
+    "dsh": ["image"],
+    "status": "composed",
+    "note": "对话附件用 image 视图承载。"
+  },
+  {
+    "name": "bubble",
+    "title": "Bubble",
+    "category": "聊天",
+    "dsh": ["assistantBubble"],
+    "status": "app",
+    "note": "聊天气泡由 App 级 assistantBubble 样式承载。"
+  },
+  {
+    "name": "marker",
+    "title": "Marker",
+    "category": "聊天",
+    "dsh": ["divider"],
+    "status": "composed",
+    "note": "对话标记映射为 divider 行。"
+  },
+  {
+    "name": "message",
+    "title": "Message",
+    "category": "聊天",
+    "dsh": ["text"],
+    "status": "composed",
+    "note": "消息正文映射为 text 组合。"
+  },
+  {
+    "name": "message-scroller",
+    "title": "Message Scroller",
+    "category": "聊天",
+    "dsh": ["stack"],
+    "status": "app",
+    "note": "消息滚动容器由 App 级 stack 列表承载。"
+  }
+]

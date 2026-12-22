@@ -12,3 +12,5 @@
 - **完成判据**：`check.mjs plugin --load --json --budget panel` 零 error、`dsh plugin --profile web add` 成功、`npm test` 全绿、`npm run verify` 通过。
 
 原话里“优化理解我的提示词”按「先给任务书定型，再派子代理」处理，落地为 `BRIEF.md` 与本文。
+
+后续用户澄清：没有 npm，直接上传 GitHub（见 `docs/GITHUB-RELEASE.md`）。

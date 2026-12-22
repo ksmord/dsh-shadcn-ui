@@ -33,6 +33,7 @@ else {
   if (/<script[^>]+src=/i.test(html)) errors.push('canvas has external script src')
   if (/<link[^>]+rel=["']?stylesheet/i.test(html)) errors.push('canvas has external stylesheet')
   if (/\beval\s*\(/.test(html)) errors.push('canvas contains eval(')
+  if (!html.includes('dshCanvas') || !html.includes('ready(document.documentElement.scrollHeight)')) errors.push('canvas missing window.dshCanvas.ready() handshake')
   if (/(https?:)?\/\/[^"'\s<>]+\.(js|css|png|jpg|jpeg|woff2?)\b/i.test(html)) errors.push('canvas references remote asset')
 }
 const canvasFiles = fs.existsSync(path.join(plugin, 'canvas')) ? fs.readdirSync(path.join(plugin, 'canvas')) : []

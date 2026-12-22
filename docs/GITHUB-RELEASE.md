@@ -19,3 +19,10 @@
 - 用户明确：没有 npm，上传到 GitHub。DSH Go 官方市场（ccch1mneyyy/dsh-go-market）的正式条目要求先有 npm 公开包，因此本次走 GitHub 仓库 + Release + `dsh-plugin` Topic 的社区发现路径，没有提交官方市场 PR。
 - 仓库首版提交：7fad7a1（feat: dsh-shadcn-ui — shadcn/ui for DSH Go）
 - 后续提交：fb2ae24（README 的 GitHub 安装说明）、1cb12bb（plugin README 的 GitHub 安装说明）
+
+
+## v0.1.1（画布握手修复）
+
+- Release：https://github.com/ksmord/dsh-shadcn-ui/releases/tag/v0.1.1
+- 附件：`dsh-shadcn-ui-0.1.1.tgz`（sha256 b772bcf774e7c65aa45a9c427f62ebd96ef9ca2c7739b275697707fb2a6b0802）
+- 修复：canvas 增加 window.dshCanvas.ready() 握手（见 docs/BUG-CANVAS-CIRCUIT-2026-12-22.md）

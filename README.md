@@ -38,7 +38,7 @@ shadcn/
 
 **从 GitHub 安装（没有 npm）**
 
-1. 打开仓库的 [Releases](https://github.com/ksmord/dsh-shadcn-ui/releases)，下载 `dsh-shadcn-ui-0.1.0.tgz`，在 DSH Go「设置 › 插件 › 已安装 › 从本地导入」选择它。
+1. 打开仓库的 [Releases](https://github.com/ksmord/dsh-shadcn-ui/releases)，下载 `dsh-shadcn-ui-0.1.1.tgz`，在 DSH Go「设置 › 插件 › 已安装 › 从本地导入」选择它。
 2. 或 clone 后把 `plugin/` 目录装进本机：
 
 ```bash

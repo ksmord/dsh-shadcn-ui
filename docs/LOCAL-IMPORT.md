@@ -8,3 +8,9 @@
 - `dsh plugin --profile web list`：`dsh-shadcn-ui@0.1.0`（实体安装，不再是 link）
 - 安装后 `check.mjs --load --json --budget panel`：load.ok true，14/14 views ok，0 error / 0 warning
 - 状态：已本地导入部署到本机 web profile。
+
+
+## 0.1.1 更新（21:02）
+
+- 新包：`/sdcard/Download/DSH-Go/dsh-shadcn-ui-0.1.1.tgz`（sha256 `b772bcf...b0802`）
+- 已 `dsh plugin --profile web remove dsh-shadcn-ui` → `dsh plugin --profile web add` 新包；profile 依赖为 `file:...0.1.1.tgz`，`dsh plugin --profile web list` → `dsh-shadcn-ui@0.1.1`

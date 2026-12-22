@@ -35,6 +35,15 @@ export default function App() {
     document.documentElement.classList.contains("dark")
   )
 
+  React.useEffect(() => {
+    const onTheme = (event: Event) => {
+      const detail = (event as CustomEvent<{ dark?: boolean }>).detail
+      setDark(!!detail?.dark)
+    }
+    window.addEventListener("dsh-canvas-theme", onTheme)
+    return () => window.removeEventListener("dsh-canvas-theme", onTheme)
+  }, [])
+
   const toggleTheme = () => {
     const next = !dark
     setDark(next)

@@ -1,6 +1,7 @@
 import React from "react"
 import { createRoot } from "react-dom/client"
 import App from "./App"
+import { connectDshCanvas } from "./dsh-canvas"
 
 // CSS 由 build.mjs 通过 @tailwindcss/cli 单独编译后内联
 
@@ -17,3 +18,6 @@ createRoot(document.getElementById("root")!).render(
     <App />
   </React.StrictMode>
 )
+
+// DSH Go 离线画布握手：不调 ready() 会被 5s readyTimeout 记 fault，第二次熔断。
+connectDshCanvas()

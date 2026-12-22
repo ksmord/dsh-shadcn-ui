@@ -9,13 +9,10 @@ shadcn/ui for DSH Go — 把 shadcn/ui 的 62 个组件、设计令牌与主题�
 - 1 个离线画布：`gallery`（真实 shadcn React 组件，单文件无外链）
 - 2 个输入框工具入口：组件库、主题令牌
 
-## 安装
+## 安装（没有 npm）
 
-在 DSH Go 的「设置 › 插件 › 插件市场」搜索 `dsh-shadcn-ui` 安装；或：
-
-```sh
-dsh plugin --profile web add dsh-shadcn-ui
-```
+- 从 GitHub Release 下载 `dsh-shadcn-ui-0.1.0.tgz` → DSH Go「设置 › 插件 › 已安装 › 从本地导入」。
+- 或 clone 仓库后：`dsh plugin --profile web add ./plugin`
 
 ## 来源
 
